@@ -16,8 +16,8 @@ The transparent Jopism Digital Solutions logo is bundled in
 language versions.
 
 The page introduces the independent side project, identifies Marché Laflamme
-as a first client project in progress without results or screenshots, and
-explains that third-party subscriptions and maintenance can cost extra.
+and JJ Photography as projects in progress, and explains that third-party
+subscriptions and maintenance can cost extra.
 
 ## Hosting
 
