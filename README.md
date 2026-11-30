@@ -11,7 +11,8 @@ French is the default (`index.html`); English is available at `en.html`.
 The EN/FR navigation links switch between the complete pages without
 JavaScript. Keep both versions in sync when changing content. All contact
 buttons in each language open `mailto:info@jopism.com`.
-The Jopism Digital Solutions logo is bundled in `assets/` and used in both
+The transparent Jopism Digital Solutions logo is bundled in
+`assets/jopism-digital-solutions-logo-transparent.png` and used in both
 language versions.
 
 The page introduces the independent side project, identifies Marché Laflamme
