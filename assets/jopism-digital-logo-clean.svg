@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" role="img" aria-label="Jopism Digital Solutions">
+  <g fill="#111820">
+    <text x="800" y="285"
+          text-anchor="middle"
+          font-family="Montserrat, Poppins, Arial, sans-serif"
+          font-size="240"
+          font-weight="800"
+          letter-spacing="12">JOPISM</text>
+    <text x="800" y="405"
+          text-anchor="middle"
+          font-family="Montserrat, Poppins, Arial, sans-serif"
+          font-size="72"
+          font-weight="650"
+          letter-spacing="18">DIGITAL SOLUTIONS</text>
+  </g>
+</svg>

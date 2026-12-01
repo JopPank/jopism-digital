@@ -11,9 +11,10 @@ French is the default (`index.html`); English is available at `en.html`.
 The EN/FR navigation links switch between the complete pages without
 JavaScript. Keep both versions in sync when changing content. All contact
 buttons in each language open `mailto:info@jopism.com`.
-The transparent Jopism Digital Solutions logo is bundled in
-`assets/jopism-digital-solutions-logo-transparent.png` and used in both
-language versions.
+Both language versions use the transparent, JPEG-derived
+`assets/jopism-digital-logo-chrome.svg` on light backgrounds and
+`assets/jopism-digital-logo-white.svg` on dark backgrounds. The simplified
+J favicon is available as SVG and a PNG fallback in `assets/`.
 
 The page introduces the independent side project, identifies Marché Laflamme
 and JJ Photography as projects in progress, and explains that third-party
