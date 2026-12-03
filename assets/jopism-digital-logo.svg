@@ -1,0 +1,32 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="440" height="140" viewBox="0 0 440 140" role="img" aria-labelledby="title desc">
+  <title id="title">Jopism Digital Solutions</title>
+  <desc id="desc">Silver J with pixel detail, followed by the Jopism Digital Solutions wordmark.</desc>
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".3" stop-color="#cbd0d5"/>
+      <stop offset=".58" stop-color="#929aa2"/>
+      <stop offset="1" stop-color="#dfe3e7"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".42" stop-color="#aeb5bc"/>
+      <stop offset=".54" stop-color="#525b64"/>
+      <stop offset="1" stop-color="#111820"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(12 20)">
+    <rect width="100" height="100" rx="22" fill="#0b0d10"/>
+    <path d="M59 20h19v44c0 18-10 28-29 28H24V76h22c8 0 13-4 13-12z" fill="url(#silver)" stroke="#69717a" stroke-width="1.5" stroke-linejoin="round"/>
+    <g fill="url(#silver)">
+      <rect x="8" y="19" width="8" height="8" rx="1"/>
+      <rect x="20" y="12" width="5" height="5" rx=".7"/>
+      <rect x="20" y="21" width="5" height="5" rx=".7"/>
+      <rect x="20" y="30" width="5" height="5" rx=".7"/>
+      <rect x="28" y="21" width="3" height="3" rx=".5"/>
+    </g>
+  </g>
+  <text x="115" y="92" fill="url(#chrome)" stroke="#68717a" stroke-width=".7" paint-order="stroke" font-family="Inter, Montserrat, Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="1" textLength="310" lengthAdjust="spacingAndGlyphs">OPISM</text>
+  <rect x="115" y="110" width="28" height="4" rx="2" fill="#9ca3aa"/>
+  <text x="155" y="121" fill="#3c434a" font-family="Inter, Montserrat, Arial, sans-serif" font-size="16" font-weight="650" letter-spacing="2" textLength="270" lengthAdjust="spacingAndGlyphs">DIGITAL SOLUTIONS</text>
+</svg>

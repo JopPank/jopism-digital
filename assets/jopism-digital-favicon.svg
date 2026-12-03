@@ -1,4 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#0f172a"/>
-<path fill="#fff" transform="translate(-20 -14) scale(.155)" d="M367,159 435,159 434,349 431,377 426,393 418,408 407,421 405,421 401,426 399,426 392,432 368,442 347,446 318,446 305,444 281,436 262,425 243,408 243,406 237,401 237,397 247,388 247,386 255,379 255,377 257,377 257,375 275,355 281,355 289,363 289,365 301,376 305,377 311,382 324,386 339,386 348,383 360,371 365,361 367,351Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".3" stop-color="#cbd0d5"/>
+      <stop offset=".58" stop-color="#929aa2"/>
+      <stop offset="1" stop-color="#dfe3e7"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22" fill="#0b0d10"/>
+  <path d="M59 20h19v44c0 18-10 28-29 28H24V76h22c8 0 13-4 13-12z" fill="url(#silver)" stroke="#69717a" stroke-width="1.5" stroke-linejoin="round"/>
+  <g fill="url(#silver)">
+    <rect x="8" y="19" width="8" height="8" rx="1"/>
+    <rect x="20" y="12" width="5" height="5" rx=".7"/>
+    <rect x="20" y="21" width="5" height="5" rx=".7"/>
+    <rect x="20" y="30" width="5" height="5" rx=".7"/>
+    <rect x="28" y="21" width="3" height="3" rx=".5"/>
+  </g>
 </svg>
