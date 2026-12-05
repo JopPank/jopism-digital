@@ -8,16 +8,15 @@ Open `index.html` in a browser. Tailwind CSS is loaded from its CDN; there is
 no build step.
 
 French is the default (`index.html`); English is available at `en.html`.
-The EN/FR navigation links switch between the complete pages without
-JavaScript. Keep both versions in sync when changing content. All contact
-buttons in each language open `mailto:info@jopism.com`.
-Both language versions use `assets/jopism-digital-logo.svg`. In the footer,
-it is displayed on a light background for contrast. The boxed J favicon is
-available as SVG and a PNG fallback in `assets/`.
+The navigation links switch between the complete pages without JavaScript.
+Keep both versions in sync when changing content. All contact buttons in each
+language open `mailto:jop@jopism.com`.
 
-The page introduces the independent side project, identifies Marché Laflamme
-and JJ Photography as projects in progress, and explains that third-party
-subscriptions and maintenance can cost extra.
+The merged page keeps the original navigation, projects, about, pricing, and
+results sections. It adds fast bilingual websites, digital housekeeping,
+local marketing, administrative workflows, practical automations, $0/month
+static hosting, and clear guardrails around bookkeeping, retainers, and
+platform ownership.
 
 ## Hosting
 
