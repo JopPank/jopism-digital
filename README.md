@@ -20,12 +20,11 @@ platform ownership.
 
 ## Analytics
 
-Both pages load Google Tag Manager container `GTM-5WD65HXV`. To collect
-Google Analytics data, configure and publish a Google tag with the GA4 web
-stream's `G-...` measurement ID in that container, triggered on all pages.
-Use Tag Manager Preview and GA4 Realtime to verify events. Review applicable
-privacy and consent requirements before enabling analytics; this site does not
-currently provide a consent banner.
+Both pages load Google tag `GTM-5WD65HXV`, which is configured for the GA4 web
+stream `G-05E9RZG40V`. Avoid adding a second tag for the same stream, which
+could duplicate events. Use GA4 Realtime to verify events. Review applicable
+privacy and consent requirements; this site does not currently provide a
+consent banner.
 
 ## Hosting
 
