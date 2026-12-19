@@ -12,7 +12,7 @@ The navigation links switch between the complete pages without JavaScript.
 Keep both versions in sync when changing content. All contact buttons in each
 language open `mailto:jop@jopism.com`.
 
-The merged page keeps the original navigation, projects, about, pricing, and
+The merged page keeps the original navigation, projects, pricing, and
 results sections. It adds fast bilingual websites, digital housekeeping,
 local marketing, administrative workflows, practical automations, $0/month
 static hosting, and clear guardrails around bookkeeping, retainers, and
