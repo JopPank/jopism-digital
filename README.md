@@ -4,13 +4,13 @@ A standalone bilingual landing page for Jopism's digital services.
 
 ## Preview
 
-Open `index.html` in a browser. Tailwind CSS is loaded from its CDN; there is
-no build step.
+Open `index.html` in a browser. Tailwind CSS is loaded from its CDN and the
+shared silver theme is in `assets/silver-theme.css`; there is no build step.
 
 French is the default (`index.html`); English is available at `en.html`.
 The navigation links switch between the complete pages without JavaScript.
 Keep both versions in sync when changing content. All contact buttons in each
-language open `mailto:jop@jopism.com`.
+language open `mailto:info@jopism.com`.
 
 The merged page keeps the original navigation, projects, pricing, and
 results sections. It adds fast bilingual websites, digital housekeeping,
