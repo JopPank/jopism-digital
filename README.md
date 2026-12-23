@@ -14,9 +14,9 @@ language open `mailto:info@jopism.com`.
 
 The merged page keeps the original navigation, projects, pricing, and
 results sections. It adds fast bilingual websites, digital housekeeping,
-local marketing, administrative workflows, practical automations, $0/month
-static hosting, and clear guardrails around bookkeeping, retainers, and
-platform ownership.
+local marketing, administrative workflows, practical automations, three
+one-time website packages, and clear guardrails around hosting costs,
+bookkeeping, retainers, and platform ownership.
 
 ## Analytics
 
