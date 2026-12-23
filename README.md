@@ -18,6 +18,10 @@ local marketing, administrative workflows, practical automations, three
 one-time website packages, and clear guardrails around hosting costs,
 bookkeeping, retainers, and platform ownership.
 
+Portfolio entries should use confirmed project statuses. Add screenshots with
+client permission and specific, verifiable outcomes as they become available;
+keep the French and English versions in sync.
+
 ## Analytics
 
 Both pages load Google tag `GTM-5WD65HXV`, which is configured for the GA4 web
