@@ -12,15 +12,16 @@ The navigation links switch between the complete pages without JavaScript.
 Keep both versions in sync when changing content. All contact buttons in each
 language open `mailto:info@jopism.com`.
 
-The merged page keeps the original navigation, projects, pricing, and
-results sections. It adds fast bilingual websites, digital housekeeping,
-local marketing, administrative workflows, practical automations, three
-one-time website packages, and clear guardrails around hosting costs,
-bookkeeping, retainers, and platform ownership.
+The page introduces Jonathan and features recent projects, practical digital
+services, three one-time website packages, and clear guardrails around hosting
+costs, bookkeeping, retainers, and platform ownership.
 
 Portfolio entries should use confirmed project statuses. Add screenshots with
 client permission and specific, verifiable outcomes as they become available;
 keep the French and English versions in sync.
+
+The contact form submits directly to Google Forms, which displays its response
+page. Keep its field values synchronized with the underlying Google Form.
 
 ## Analytics
 

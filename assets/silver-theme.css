@@ -171,11 +171,6 @@ body input[type="checkbox"] {
     accent-color: #d4d4d8;
 }
 
-body #form-success {
-    background: #202025;
-    border-color: #52525b;
-}
-
 body footer.bg-slate-950 {
     background: #1b1b20;
     border-top: 1px solid #52525b;
