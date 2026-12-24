@@ -147,6 +147,10 @@ body button[type="submit"]:hover {
     border-color: #fff;
 }
 
+#jopism-intake-form[hidden] {
+    display: none;
+}
+
 body input:not([type="checkbox"]),
 body textarea,
 body select {

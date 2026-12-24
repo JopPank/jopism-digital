@@ -1,6 +1,9 @@
 const contactForm = document.querySelector('#jopism-intake-form');
 const contactStatus = document.querySelector('#contact-status');
 const submitButton = contactForm.querySelector('button[type="submit"]');
+const contactConfirmation = document.querySelector('#contact-confirmation');
+const confirmationHeading = document.querySelector('#contact-confirmation-heading');
+const contactAgain = document.querySelector('#contact-again');
 
 contactForm.addEventListener('submit', async (event) => {
     event.preventDefault();
@@ -21,8 +24,9 @@ contactForm.addEventListener('submit', async (event) => {
             throw new Error(`Web3Forms rejected the submission (HTTP ${response.status}).`);
         }
 
-        contactForm.reset();
-        contactStatus.textContent = contactForm.dataset.success;
+        contactForm.hidden = true;
+        contactConfirmation.hidden = false;
+        confirmationHeading.focus();
     } catch (error) {
         console.error('Contact form submission failed:', error);
         contactStatus.textContent = contactForm.dataset.error;
@@ -30,4 +34,12 @@ contactForm.addEventListener('submit', async (event) => {
         submitButton.disabled = false;
         submitButton.textContent = buttonText;
     }
+});
+
+contactAgain.addEventListener('click', () => {
+    contactForm.reset();
+    contactStatus.textContent = '';
+    contactConfirmation.hidden = true;
+    contactForm.hidden = false;
+    contactForm.querySelector('#contact-name').focus();
 });
