@@ -25,6 +25,8 @@ this site. With JavaScript enabled, it reports whether Web3Forms accepted the
 submission; without JavaScript, the browser opens the Web3Forms response page.
 The access key controls the recipient in Web3Forms. Test delivery to the intended
 inbox after changing it; API acceptance alone does not confirm email delivery.
+The contact field accepts an email address or phone number and is sent as a
+custom field, so it is not automatically used as the email reply-to address.
 
 ## Analytics
 
