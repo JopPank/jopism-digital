@@ -20,8 +20,11 @@ Portfolio entries should use confirmed project statuses. Add screenshots with
 client permission and specific, verifiable outcomes as they become available;
 keep the French and English versions in sync.
 
-The contact form submits directly to Google Forms, which displays its response
-page. Keep its field values synchronized with the underlying Google Form.
+The contact form submits to Web3Forms using the public access key supplied for
+this site. With JavaScript enabled, it reports whether Web3Forms accepted the
+submission; without JavaScript, the browser opens the Web3Forms response page.
+The access key controls the recipient in Web3Forms. Test delivery to the intended
+inbox after changing it; API acceptance alone does not confirm email delivery.
 
 ## Analytics
 
