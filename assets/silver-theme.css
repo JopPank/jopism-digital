@@ -73,10 +73,11 @@ body main > section:first-child {
 }
 
 body main > section:first-child h1 {
-    background: linear-gradient(180deg, #fff 20%, #d4d4d8 115%);
-    background-clip: text;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: #f4f4f5;
+    -webkit-text-fill-color: #f4f4f5;
+    background: none;
+    text-rendering: optimizeLegibility;
+    text-wrap: balance;
 }
 
 body .bg-emerald-100 {
