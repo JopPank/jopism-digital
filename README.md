@@ -12,9 +12,8 @@ The navigation links switch between the complete pages without JavaScript.
 Keep both versions in sync when changing content. All contact buttons in each
 language open `mailto:info@jopism.com`.
 
-The page introduces Jonathan and features recent projects, practical digital
-services, three one-time website packages, and clear guardrails around hosting
-costs, bookkeeping, retainers, and platform ownership.
+The page introduces Jonathan and features recent projects, three ways to get
+free digital help, and information about hosting costs and client ownership.
 
 Portfolio entries should use confirmed project statuses. Add screenshots with
 client permission and specific, verifiable outcomes as they become available;
