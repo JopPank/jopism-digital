@@ -129,6 +129,65 @@ body main article.package-card--recommended {
     font-weight: 700;
 }
 
+.comparison-table-wrap {
+    overflow-x: auto;
+    border: 1px solid rgba(212, 212, 216, 0.35);
+    border-radius: 0.75rem;
+    background: linear-gradient(145deg, #27272a, #18181b);
+}
+
+.comparison-table-wrap:focus-visible {
+    outline: 2px solid #f4f4f5;
+    outline-offset: 3px;
+}
+
+.comparison-table {
+    width: 100%;
+    min-width: 40rem;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid rgba(212, 212, 216, 0.15);
+    text-align: left;
+    vertical-align: top;
+}
+
+.comparison-table thead th {
+    background: rgba(9, 9, 11, 0.5);
+    color: #f4f4f5;
+}
+
+.comparison-table tbody th {
+    width: 23%;
+    color: #f4f4f5;
+}
+
+.comparison-table td {
+    width: 38.5%;
+    color: #d4d4d8;
+}
+
+.comparison-table tr > :last-child {
+    border-left: 1px solid rgba(212, 212, 216, 0.25);
+    background: rgba(212, 212, 216, 0.08);
+    color: #f4f4f5;
+}
+
+.comparison-table tbody tr:last-child > * {
+    border-bottom: 0;
+}
+
+.comparison-subtitle {
+    color: #d4d4d8;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
 body a.bg-slate-800:not([aria-current]),
 body button[type="submit"] {
     background: linear-gradient(135deg, #fff 0%, #d4d4d8 45%, #a1a1aa 100%);
