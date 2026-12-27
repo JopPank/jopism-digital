@@ -25,6 +25,17 @@ jobs:
       - name: Check out site
         uses: actions/checkout@v4
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build Tailwind CSS
+        run: |
+          npm ci
+          npm run build:css
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 

@@ -4,16 +4,18 @@ A standalone bilingual landing page for Jopism's digital services.
 
 ## Preview
 
-Open `index.html` in a browser. Tailwind CSS is loaded from its CDN and the
-shared silver theme is in `assets/silver-theme.css`; there is no build step.
+Build the local Tailwind stylesheet with `npm ci` followed by `npm run build:css`,
+then open `index.html` in a browser. The generated `assets/tailwind.css` contains
+only the utilities used by the pages; the shared silver theme is in
+`assets/silver-theme.css`.
 
 French is the default (`index.html`); English is available at `en.html`.
 The navigation links switch between the complete pages without JavaScript.
 Keep both versions in sync when changing content. All contact buttons in each
 language open `mailto:info@jopism.com`.
 
-The page introduces Jonathan and features recent projects, three ways to get
-free digital help, and information about hosting costs and client ownership.
+The page introduces Jonathan and features digital services, three ways to get
+help, project examples, and information about hosting costs and client ownership.
 
 Portfolio entries should use confirmed project statuses. Add screenshots with
 client permission and specific, verifiable outcomes as they become available;
