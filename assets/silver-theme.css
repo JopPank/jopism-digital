@@ -129,10 +129,6 @@ body main article.package-card--recommended {
     font-weight: 700;
 }
 
-body [aria-labelledby="guardrails-heading"] {
-    border-color: #27272a;
-}
-
 body a.bg-slate-800:not([aria-current]),
 body button[type="submit"] {
     background: linear-gradient(135deg, #fff 0%, #d4d4d8 45%, #a1a1aa 100%);
