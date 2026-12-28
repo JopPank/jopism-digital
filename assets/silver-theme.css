@@ -131,9 +131,10 @@ body main article.package-card--recommended {
 
 .comparison-table-wrap {
     overflow-x: auto;
-    border: 1px solid rgba(212, 212, 216, 0.35);
+    border: 2px solid rgba(244, 244, 245, 0.55);
     border-radius: 0.75rem;
     background: linear-gradient(145deg, #27272a, #18181b);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
 }
 
 .comparison-table-wrap:focus-visible {
@@ -143,7 +144,7 @@ body main article.package-card--recommended {
 
 .comparison-table {
     width: 100%;
-    min-width: 40rem;
+    min-width: 44rem;
     border-collapse: collapse;
     font-size: 0.95rem;
     line-height: 1.5;
@@ -162,6 +163,16 @@ body main article.package-card--recommended {
     color: #f4f4f5;
 }
 
+.comparison-table thead th:nth-child(2) {
+    color: #a1a1aa;
+}
+
+.comparison-table thead th:last-child {
+    background: #f4f4f5;
+    color: #09090b;
+    border-bottom: 3px solid #34d399;
+}
+
 .comparison-table tbody th {
     width: 23%;
     color: #f4f4f5;
@@ -172,10 +183,20 @@ body main article.package-card--recommended {
     color: #d4d4d8;
 }
 
+.comparison-table tbody td:nth-child(2) {
+    color: #a1a1aa;
+}
+
 .comparison-table tr > :last-child {
-    border-left: 1px solid rgba(212, 212, 216, 0.4);
-    background: rgba(212, 212, 216, 0.1);
-    color: #f4f4f5;
+    border-left: 2px solid rgba(52, 211, 153, 0.75);
+    background: linear-gradient(180deg, rgba(52, 211, 153, 0.17), rgba(52, 211, 153, 0.08));
+    color: #fff;
+    font-weight: 700;
+}
+
+.comparison-table tr > :last-child::before {
+    content: "\2713 ";
+    color: #34d399;
 }
 
 .comparison-table tbody tr:last-child > * {
@@ -186,6 +207,10 @@ body main article.package-card--recommended {
     color: #d4d4d8;
     font-size: 0.85rem;
     font-weight: 400;
+}
+
+.comparison-table thead th:last-child .comparison-subtitle {
+    color: #52525b;
 }
 
 body a.bg-slate-800:not([aria-current]),
