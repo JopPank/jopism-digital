@@ -141,17 +141,13 @@ body main article[class]:hover {
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32), 0 0 18px rgba(228, 228, 231, 0.14);
 }
 
-.benefit-number {
+.benefit-icon {
     display: block;
-    width: fit-content;
+    width: 2.25rem;
+    height: 2.25rem;
     margin-bottom: 0.75rem;
     color: #d4d4d8;
-    font-size: 0.75rem;
-    line-height: 1;
-    font-weight: 800;
-    letter-spacing: 0.18em;
-    border-bottom: 1px solid #a1a1aa;
-    padding-bottom: 0.35rem;
+    filter: drop-shadow(0 0 5px rgba(228, 228, 231, 0.12));
 }
 
 @keyframes benefit-shimmer {
