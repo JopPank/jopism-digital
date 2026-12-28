@@ -273,6 +273,10 @@ body main article.package-card--recommended {
     color: #a1a1aa;
 }
 
+.comparison-table tr > :nth-child(2) {
+    border-left: 1px solid rgba(212, 212, 216, 0.42);
+}
+
 .comparison-table thead th:last-child {
     background: #f4f4f5;
     color: #09090b;
