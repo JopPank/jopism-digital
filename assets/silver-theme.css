@@ -143,11 +143,22 @@ body main article[class]:hover {
 
 .benefit-icon {
     display: block;
+    flex: 0 0 auto;
     width: 2.25rem;
     height: 2.25rem;
-    margin-bottom: 0.75rem;
     color: #d4d4d8;
     filter: drop-shadow(0 0 5px rgba(228, 228, 231, 0.12));
+}
+
+.benefit-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.benefit-card-heading h3 {
+    min-width: 0;
 }
 
 @keyframes benefit-shimmer {
