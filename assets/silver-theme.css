@@ -161,6 +161,17 @@ body main article[class]:hover {
     min-width: 0;
 }
 
+.benefit-title {
+    font-size: 1rem;
+    line-height: 1.25;
+    font-weight: 700;
+}
+
+.benefit-description {
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
 @keyframes benefit-shimmer {
     0%, 18% {
         left: -45%;
