@@ -109,6 +109,73 @@ body main article[class]:hover {
     box-shadow: 0 0 16px rgba(228, 228, 231, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
+.benefit-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.benefit-card::after {
+    content: "";
+    position: absolute;
+    inset: -40% auto -40% -45%;
+    width: 38%;
+    transform: rotate(18deg);
+    background: linear-gradient(90deg, transparent, rgba(244, 244, 245, 0.14), transparent);
+    animation: benefit-shimmer 7s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.benefit-card:nth-of-type(2)::after {
+    animation-delay: -2.3s;
+}
+
+.benefit-card:nth-of-type(3)::after {
+    animation-delay: -4.6s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    border-color: #fafafa;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32), 0 0 18px rgba(228, 228, 231, 0.14);
+}
+
+.benefit-number {
+    display: block;
+    width: fit-content;
+    margin-bottom: 0.75rem;
+    color: #d4d4d8;
+    font-size: 0.75rem;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    border-bottom: 1px solid #a1a1aa;
+    padding-bottom: 0.35rem;
+}
+
+@keyframes benefit-shimmer {
+    0%, 18% {
+        left: -45%;
+    }
+    62%, 100% {
+        left: 115%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .benefit-card,
+    .benefit-card:hover {
+        transition: none;
+        transform: none;
+    }
+
+    .benefit-card::after {
+        animation: none;
+        display: none;
+    }
+}
+
 body main article.package-card {
     background: linear-gradient(145deg, #27272a, #18181b);
     border: 1px solid rgba(212, 212, 216, 0.35);
