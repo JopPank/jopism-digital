@@ -36,13 +36,34 @@ jobs:
           npm ci
           npm run build:css
 
+      - name: Stage static site
+        run: |
+          rm -rf _site
+          mkdir -p _site/assets
+          cp index.html en.html 404.html robots.txt sitemap.xml CNAME _site/
+          cp \
+            assets/tailwind.css \
+            assets/silver-theme.css \
+            assets/contact-form.js \
+            assets/consent.js \
+            assets/jopism-digital-logo-chrome.svg \
+            assets/jopism-digital-favicon.png \
+            assets/jopism-digital-favicon.svg \
+            assets/apple-touch-icon.png \
+            assets/og-card.png \
+            assets/jonathan.jpg \
+            assets/portfolio-jj.jpg \
+            assets/portfolio-bettina.jpg \
+            assets/portfolio-marche-laflamme.jpg \
+            _site/assets/
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Upload static site
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Deploy site

@@ -1,36 +1,43 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-5WD65HXV');</script>
-    <!-- End Google Tag Manager -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Modernisation numérique, développement web, SEO local et courriel professionnel pour les commerces indépendants.">
+    <meta name="description" content="Sites web bilingues, fiche d’établissement Google, automatisations et aide numérique pratique pour les petites entreprises.">
     <meta name="theme-color" content="#1b1b20">
     <link rel="canonical" href="https://digital.jopism.com/">
     <link rel="alternate" hreflang="fr" href="https://digital.jopism.com/">
     <link rel="alternate" hreflang="en" href="https://digital.jopism.com/en.html">
+    <link rel="alternate" hreflang="x-default" href="https://digital.jopism.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jopism Digital Solutions">
+    <meta property="og:locale" content="fr_CA">
+    <meta property="og:locale:alternate" content="en_CA">
+    <meta property="og:title" content="Services Numériques | Jopism Digital Solutions">
+    <meta property="og:description" content="Sites web bilingues, fiche d’établissement Google, automatisations et aide numérique pratique pour les petites entreprises.">
+    <meta property="og:url" content="https://digital.jopism.com/">
+    <meta property="og:image" content="https://digital.jopism.com/assets/og-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jopism Digital Solutions — digital.jopism.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Services Numériques | Jopism Digital Solutions">
+    <meta name="twitter:description" content="Sites web bilingues, fiche d’établissement Google, automatisations et aide numérique pratique pour les petites entreprises.">
+    <meta name="twitter:image" content="https://digital.jopism.com/assets/og-card.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="icon" href="assets/jopism-digital-favicon.png" type="image/png" sizes="256x256">
     <link rel="icon" href="assets/jopism-digital-favicon.svg" type="image/svg+xml">
     <title>Services Numériques | Jopism Digital Solutions</title>
     <link rel="stylesheet" href="assets/tailwind.css">
     <link rel="stylesheet" href="assets/silver-theme.css">
     <script src="assets/contact-form.js" defer></script>
+    <script src="assets/consent.js" defer></script>
 </head>
 <body class="bg-slate-50 text-slate-900 font-sans antialiased">
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WD65HXV"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
     <nav class="bg-white shadow-sm py-4 border-b border-slate-200" aria-label="Navigation principale">
         <div class="max-w-6xl mx-auto px-4 flex flex-wrap gap-4 justify-between items-center">
             <a href="https://digital.jopism.com/" aria-label="Jopism Digital Solutions" class="inline-flex items-center">
-                <img src="assets/jopism-logo-transparent-1200w.png" alt="Jopism Digital Solutions" class="h-12 w-auto max-w-[42vw]" width="1200" height="404">
+                <img src="assets/jopism-digital-logo-chrome.svg" alt="Jopism Digital Solutions" class="h-12 w-auto max-w-[42vw]" width="1540" height="480">
             </a>
             <div class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600">
                 <a href="#expertise-heading" class="hover:text-slate-900 transition">Services</a>
@@ -43,8 +50,14 @@
                     <a href="en.html" lang="en" hreflang="en" aria-label="View in English" class="px-3 py-2 rounded-l-md hover:bg-slate-100">EN</a>
                     <a href="index.html" lang="fr" hreflang="fr" aria-current="page" aria-label="Français" class="px-3 py-2 rounded-r-md bg-slate-800 text-white">FR</a>
                 </div>
-                <a href="mailto:info@jopism.com" class="bg-slate-800 hover:bg-slate-900 text-white px-5 py-2 rounded-md text-sm font-semibold transition">Me contacter</a>
+                <a href="#contact" class="bg-slate-800 hover:bg-slate-900 text-white px-5 py-2 rounded-md text-sm font-semibold transition">Me contacter</a>
             </div>
+        </div>
+        <div class="mobile-nav-row lg:hidden max-w-6xl mx-auto px-4 mt-3 pt-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm font-semibold text-slate-600">
+            <a href="#expertise-heading" class="hover:text-slate-900 transition">Services</a>
+            <a href="#packages-heading" class="hover:text-slate-900 transition">Fonctionnement</a>
+            <a href="#work-heading" class="hover:text-slate-900 transition">Exemples</a>
+            <a href="#contact" class="hover:text-slate-900 transition">Contact</a>
         </div>
     </nav>
 
@@ -130,9 +143,9 @@
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <article class="package-card p-6 rounded-xl flex flex-col">
                         <h3 class="package-title package-title--bronze">Bronze — Votre présence en ligne</h3>
-                        <div class="flex items-baseline justify-between gap-3 mt-4">
-                            <p class="text-3xl font-bold"><del class="text-slate-400">150 $ CA</del></p>
-                            <p class="text-xl font-bold text-emerald-300">GRATUIT</p>
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 mt-4">
+                            <p class="text-2xl lg:text-3xl font-bold whitespace-nowrap shrink-0"><del class="text-slate-400">150 $ CA</del></p>
+                            <p class="text-xl font-bold text-emerald-300 whitespace-nowrap">GRATUIT</p>
                         </div>
                         <p class="mt-4 text-base font-semibold text-slate-100">Pour les commerces qui n’ont pas encore de site web ou qui ont besoin d’un meilleur site.</p>
                         <ul class="list-disc pl-5 mt-5 space-y-2 text-slate-300 flex-1">
@@ -141,13 +154,13 @@
                             <li>Coordonnées et renseignements sur votre commerce</li>
                             <li>Aide pour mettre le tout en ligne</li>
                         </ul>
-                        <a href="#contact" class="mt-6 inline-block bg-slate-800 hover:bg-slate-900 text-white px-5 py-3 rounded-md font-bold text-center transition">Mettons votre commerce en ligne</a>
+                        <a href="#contact" class="package-cta mt-6 flex items-center justify-center bg-slate-800 hover:bg-slate-900 text-white px-4 py-3 rounded-md font-bold text-center transition">Mettons votre commerce en ligne</a>
                     </article>
                     <article class="package-card package-card--recommended p-6 rounded-xl flex flex-col">
                         <h3 class="package-title package-title--silver">Argent — Soyez visible</h3>
-                        <div class="flex items-baseline justify-between gap-3 mt-4">
-                            <p class="text-3xl font-bold"><del class="text-slate-400">350 $ CA</del></p>
-                            <p class="text-xl font-bold text-emerald-300">GRATUIT</p>
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 mt-4">
+                            <p class="text-2xl lg:text-3xl font-bold whitespace-nowrap shrink-0"><del class="text-slate-400">350 $ CA</del></p>
+                            <p class="text-xl font-bold text-emerald-300 whitespace-nowrap">GRATUIT</p>
                         </div>
                         <p class="mt-4 text-base font-semibold text-slate-100">Pour les commerces qui veulent améliorer leur présence en ligne.</p>
                         <ul class="list-disc pl-5 mt-5 space-y-2 text-slate-300 flex-1">
@@ -156,14 +169,14 @@
                             <li>Meilleure présentation de vos services</li>
                             <li>Aide pour que les clients puissent vous joindre</li>
                         </ul>
-                        <a href="#contact" class="mt-6 inline-block bg-slate-800 hover:bg-slate-900 text-white px-5 py-3 rounded-md font-bold text-center transition">Aidons les clients à vous trouver</a>
+                        <a href="#contact" class="package-cta mt-6 flex items-center justify-center bg-slate-800 hover:bg-slate-900 text-white px-4 py-3 rounded-md font-bold text-center transition">Aidons les clients à vous trouver</a>
                     </article>
                     <article class="package-card p-6 rounded-xl flex flex-col">
                         <h3 class="package-title package-title--gold">Or — Organisez-vous</h3>
-                        <div class="flex items-baseline justify-between gap-3 mt-4">
-                            <p class="text-3xl font-bold"><del class="text-slate-400">700 $ CA</del></p>
+                        <div class="flex flex-wrap items-baseline justify-between gap-2 mt-4">
+                            <p class="text-2xl lg:text-3xl font-bold whitespace-nowrap shrink-0"><del class="text-slate-400">700 $ CA</del></p>
                             <div class="text-right">
-                                <p class="text-base font-bold text-emerald-300">Achetez-moi un café</p>
+                                <p class="text-base font-bold text-emerald-300 whitespace-nowrap">Achetez-moi un café</p>
                                 <p class="text-slate-400 text-sm mt-1">Entièrement facultatif.</p>
                             </div>
                         </div>
@@ -174,9 +187,12 @@
                             <li>Organisation du travail avec des feuilles de calcul</li>
                             <li>Aide avec l’IA, par exemple pour rédiger du contenu</li>
                         </ul>
-                        <a href="#contact" class="mt-6 inline-block bg-slate-800 hover:bg-slate-900 text-white px-5 py-3 rounded-md font-bold text-center transition">Simplifions votre travail</a>
+                        <a href="#contact" class="package-cta mt-6 flex items-center justify-center bg-slate-800 hover:bg-slate-900 text-white px-4 py-3 rounded-md font-bold text-center transition">Simplifions votre travail</a>
                     </article>
                 </div>
+                <p class="mt-8 max-w-3xl mx-auto text-center text-sm text-slate-400 leading-relaxed">
+                    <strong class="text-slate-100">Pourquoi gratuit?</strong> Jopism Digital Solutions est un projet personnel : j’aide les commerces locaux à améliorer leur présence en ligne tout en bâtissant mon portfolio, sans frais cachés ni engagement.
+                </p>
             </div>
         </section>
 
@@ -186,8 +202,7 @@
                     <h2 id="comparison-heading" class="text-3xl font-bold">Louer un outil vs. posséder votre site</h2>
                     <p class="text-slate-600 mt-4">Deux façons d’avoir un site web : à vous de choisir ce qui vous convient.</p>
                 </div>
-                <p id="comparison-scroll-hint" class="text-sm text-slate-400 mb-3 sm:hidden">Glissez vers le côté pour voir tout le tableau.</p>
-                <div class="comparison-table-wrap" role="region" aria-labelledby="comparison-heading" aria-describedby="comparison-scroll-hint" tabindex="0">
+                <div class="comparison-table-wrap" role="region" aria-labelledby="comparison-heading">
                     <table class="comparison-table">
                         <caption class="sr-only">Comparaison des créateurs de sites web et de Jopism Digital Solutions</caption>
                         <thead>
@@ -200,28 +215,28 @@
                         <tbody>
                             <tr>
                                 <th scope="row">Création et frais mensuels</th>
-                                <td>Frais de création, honoraires d'agence ou forfaits récurrents</td>
-                                <td>0 $ de mise en place et aucun forfait mensuel</td>
+                                <td data-label="Créateurs de sites">Frais de création, honoraires d'agence ou forfaits récurrents</td>
+                                <td data-label="Jopism Digital Solutions">0 $ de mise en place et aucun forfait mensuel</td>
                             </tr>
                             <tr>
                                 <th scope="row">Hébergement et domaine</th>
-                                <td>~240–420 $/an pour Wix/Squarespace ou ~60–120 $/an pour WordPress.com, renouvellements en sus</td>
-                                <td>0 $/mois d'hébergement; vous possédez et renouvelez votre domaine directement</td>
+                                <td data-label="Créateurs de sites">~240–420 $/an pour Wix/Squarespace ou ~60–120 $/an pour WordPress.com, renouvellements en sus</td>
+                                <td data-label="Jopism Digital Solutions">0 $/mois d'hébergement; vous possédez et renouvelez votre domaine directement</td>
                             </tr>
                             <tr>
                                 <th scope="row">Propriété et transfert</th>
-                                <td>Votre site reste lié à la plateforme; changer implique souvent de tout refaire ou recréer</td>
-                                <td>Vous possédez le code source et les comptes. Le site peut être hébergé sur différentes plateformes compatibles, sans verrouillage propriétaire</td>
+                                <td data-label="Créateurs de sites">Votre site reste lié à la plateforme; changer implique souvent de tout refaire ou recréer</td>
+                                <td data-label="Jopism Digital Solutions">Vous possédez le code source et les comptes. Le site peut être hébergé sur différentes plateformes compatibles, sans verrouillage propriétaire</td>
                             </tr>
                             <tr>
                                 <th scope="row">Adapté aux mobiles</th>
-                                <td>Ajustements souvent nécessaires sur mobile</td>
-                                <td>Adapté aux mobiles automatiquement dès le premier jour</td>
+                                <td data-label="Créateurs de sites">Ajustements souvent nécessaires sur mobile</td>
+                                <td data-label="Jopism Digital Solutions">Adapté aux mobiles automatiquement dès le premier jour</td>
                             </tr>
                             <tr>
                                 <th scope="row">Bilingue FR/EN</th>
-                                <td>Souvent réservé aux forfaits supérieurs, extensions ou sites dupliqués</td>
-                                <td>Bascule FR/EN intégrée dès le premier jour</td>
+                                <td data-label="Créateurs de sites">Souvent réservé aux forfaits supérieurs, extensions ou sites dupliqués</td>
+                                <td data-label="Jopism Digital Solutions">Bascule FR/EN intégrée dès le premier jour</td>
                             </tr>
                         </tbody>
                     </table>
@@ -247,8 +262,8 @@
                     <p class="text-slate-600 leading-relaxed">Création du site web de cette boutique-atelier du Vieux-Aylmer, qui propose des savons et soins artisanaux, des cadeaux de créateurs locaux et des ateliers de fabrication de savon.</p>
                     <a href="https://bettinaetcie.ca/" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center font-semibold text-slate-800 underline underline-offset-4 hover:text-slate-600">Visiter le site</a>
                 </article>
-                <article class="bg-white border border-slate-200 rounded-xl p-8">
-                    <img src="assets/portfolio-marche-laflamme.jpg" alt="Capture d’écran du concept de site web pour le Marché Laflamme" width="1261" height="813" loading="lazy" class="w-full aspect-[16/10] object-cover object-top rounded-lg mb-5">
+                <article class="bg-white border border-slate-200 rounded-xl p-8 md:col-span-2 md:max-w-md md:mx-auto lg:col-span-1 lg:max-w-none">
+                    <img src="assets/portfolio-marche-laflamme.jpg" alt="Capture d’écran du concept de site web pour le Marché Laflamme" width="1261" height="1016" loading="lazy" class="w-full aspect-[16/10] object-cover object-top rounded-lg mb-5">
                     <p class="text-sm font-semibold text-slate-800 mb-3">Concept de site en cours de test</p>
                     <h3 class="text-2xl font-bold mb-3">Marché Laflamme</h3>
                     <p class="text-slate-600 leading-relaxed">Concept de site web pour le Marché Laflamme, une épicerie d’Aylmer, actuellement en cours de test.</p>
@@ -270,10 +285,11 @@
                          data-error="Votre message n’a pas pu être transmis. Réessayez ou écrivez directement à info@jopism.com."
                           class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
                        <input type="hidden" name="access_key" value="eabbc06f-a122-46df-9482-59c33e402296">
+                       <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
                         <div>
                            <label for="contact-name" class="block text-sm font-semibold text-slate-800 mb-1">Votre nom et votre commerce *</label>
                            <input id="contact-name" type="text" name="name" required
-                                  placeholder="ex. : Boutique Martin — 105 rue Principale"
+                                  placeholder="ex. : Boutique Martin — rue Principale"
                                    class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600 text-sm" />
                         </div>
 
@@ -327,22 +343,37 @@
                     <div id="contact-confirmation" hidden class="mt-6 rounded-xl border border-slate-400 bg-slate-800 p-6 sm:p-8 text-center">
                         <div aria-hidden="true" class="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full border border-slate-400 text-2xl">✓</div>
                         <h3 id="contact-confirmation-heading" tabindex="-1" class="text-2xl font-bold text-white">Message transmis</h3>
-                        <p class="mt-3 text-slate-300">Merci ! Votre message a été transmis. Je communiquerai avec vous.</p>
+                        <p class="mt-3 text-slate-300">Merci! Votre message a été transmis. Je communiquerai avec vous.</p>
                         <button id="contact-again" type="button" class="mt-6 rounded-lg border border-slate-400 px-5 py-2 font-semibold text-white hover:bg-slate-700 transition">Envoyer un autre message</button>
                     </div>
 
-                    <p class="mt-5 text-center text-xs text-slate-500">Vous préférez écrire directement ? Écrivez à <a href="mailto:info@jopism.com" class="underline">info@jopism.com</a>.</p>
+                    <p class="mt-5 text-center text-xs text-slate-500">Vous préférez écrire directement? Écrivez à <a href="mailto:info@jopism.com" class="underline">info@jopism.com</a>.</p>
                 </div>
             </div>
         </section>
         </div>
     </main>
 
-    <footer class="bg-slate-950 text-slate-400 py-8 text-center">
-        <img src="assets/jopism-logo-transparent-1200w.png" alt="Jopism Digital Solutions" class="mx-auto mb-4 h-16 w-auto max-w-full bg-white rounded-lg p-1" width="1200" height="404">
-        <p class="text-sm">&copy; 2026 <a href="https://digital.jopism.com" class="hover:text-white transition">Jopism Digital Solutions</a>. Stratégies numériques pour commerçants indépendants.</p>
-        <p class="mt-2 text-sm"><a href="mailto:info@jopism.com" class="hover:text-white transition">info@jopism.com</a></p>
+    <footer class="bg-slate-950 text-slate-400 py-8 px-4 text-center">
+        <img src="assets/jopism-digital-logo-chrome.svg" alt="Jopism Digital Solutions" class="mx-auto mb-4 h-16 w-auto max-w-full" width="1540" height="480">
+        <p class="text-sm">&copy; 2026–2027 <a href="https://digital.jopism.com/" class="hover:text-white transition">Jopism Digital Solutions</a>. Stratégies numériques pour commerçants indépendants.</p>
+        <p class="mt-2 text-sm">
+            <a href="mailto:info@jopism.com" class="hover:text-white transition">info@jopism.com</a>
+            <span aria-hidden="true" class="mx-2">·</span>
+            <button id="consent-preferences" type="button" class="underline underline-offset-4 hover:text-white transition">Préférences de témoins</button>
+        </p>
+        <p class="mt-3 max-w-2xl mx-auto text-xs text-slate-500">Les renseignements transmis par le formulaire servent uniquement à répondre à votre demande. Les outils de mesure d’audience ne sont activés qu’avec votre consentement.</p>
     </footer>
+
+    <div id="consent-banner" class="consent-banner" role="region" aria-label="Préférences de témoins" hidden>
+        <div class="consent-banner__inner">
+            <p class="consent-banner__text">Ce site peut utiliser Google Analytics pour mesurer sa fréquentation. Aucun témoin analytique n’est chargé sans votre accord.</p>
+            <div class="consent-banner__actions">
+                <button id="consent-decline" type="button" class="consent-btn consent-btn--secondary">Refuser</button>
+                <button id="consent-accept" type="button" class="consent-btn consent-btn--primary">Accepter</button>
+            </div>
+        </div>
+    </div>
 
 </body>
 </html>
